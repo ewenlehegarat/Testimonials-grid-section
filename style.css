@@ -1,0 +1,212 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Outfit:wght@100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--ff-serif);
+}
+
+:root {
+    /* Colors  */
+    --clr-neutral-100: hsl(0, 0%, 81%);
+    --clr-neutral-300: hsl(210, 46%, 95%);
+
+    --clr-voilet: hsl(263, 55%, 52%);
+    --clr-grayish-blue: hsl(217, 19%, 35%);
+    --clr-blackish-blue: hsl(219, 29%, 14%);
+    --clr-white: hsl(0, 0%, 100%);
+
+    /* Font Families  */
+    --ff-serif: "Barlow Semi Condensed", sans-serif;
+
+
+    /* Font Weigth  */
+    --fw-normal: 500;
+    --fw-bold: 600;
+
+    /* Typography  */
+    --fs-400: .8125rem;
+    --fs-500: 1rem;
+    --fs-600: 1.5rem;
+}
+
+body{
+    background-color: var(--clr-neutral-300);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main{
+    width: 1380px;
+    height: 740px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    gap: 40px;
+    color: var(--clr-white);
+    .div1, .div2, .div3, .div4, .div5{
+        padding: 35px;
+        border-radius: 10px;
+        box-shadow: 100px 100px 100px 0px var(--clr-neutral-100);
+        img{
+            border-radius: 50%;
+            width: 40px;
+        }
+    }
+    .div1{
+        background-color: var(--clr-voilet);
+        width: 700px;
+        height: 340px;
+        grid-column: span 3 / span 3;
+        grid-row: span 2 / span 2;
+        background-image: url(images/bg-pattern-quotation.svg);
+        background-repeat: no-repeat;
+        background-size: 130px;
+        background-position: 85% 0%;
+        img{
+            border: 2px solid rgba(167, 117, 242);
+        }
+        h4{
+            width: 600px;
+        }
+        p{
+            width: 600px;
+        }
+    }
+    .div2{
+        background-color: var(--clr-grayish-blue);
+        width: 300px;
+        height: 340px;
+        grid-row: span 2 / span 2;
+        grid-column-start: 4;
+    }
+    .div3{
+        background-color: var(--clr-white);
+        width: 300px;
+        height: 340px;
+        grid-column-start: 1;
+        grid-row-start: 3;
+        color: var(--clr-blackish-blue);
+    }
+    .div4{
+        background-color: var(--clr-blackish-blue);
+        width: 700px;
+        height: 340px;
+        grid-column: span 3 / span 3;
+        grid-row: span 2 / span 2;
+        grid-column-start: 2;
+        grid-row-start: 3;
+        img{
+            border: 2px solid var(--clr-voilet);
+        }
+        h4{
+            width: 600px;
+        }
+        p{
+            width: 590px;
+        }
+    }
+    .div5{
+        width: 300px;
+        height: 720px;
+        background-color: var(--clr-white);
+        grid-row: span 2 / span 2;
+        grid-row: span 4 / span 4;
+        grid-column-start: 5;
+        color: var(--clr-blackish-blue);
+        p{
+            width: 200px;
+        }   
+    }
+    .avatar{
+       display: flex;
+       align-items: center;
+       img{
+        margin-right: var(--fs-500);
+       }
+    }
+    h2{
+        font-size: var(--fs-500);
+        font-weight: var(--fw-bold);
+    }
+    h3{
+        font-size: var(--fs-400);
+        font-weight: var(--fw-normal);
+    }
+    h4{
+        font-size: var(--fs-600);
+        font-weight: var(--fw-bold);
+        margin: var(--fs-600) 0;
+    }
+    p{
+        font-size: var(--fs-500);
+        font-weight: var(--fw-normal);
+        opacity: 80%;
+    }
+}
+
+@media screen and (max-width: 1451px){
+    body{
+        padding: 50px 30px;
+    }
+    main{
+        display: flex;
+        flex-direction: column;
+        height: 3000px;
+        .div1, .div2, .div3, .div4, .div5{
+            width: 325px;
+            border-radius: 9px;
+        }
+        .div1{
+            background-image: none;
+            height: 500px;
+            h4{
+                width: 200px;
+            }
+            p{
+                width: 240px;
+            }
+        }
+        .div2{
+            height: 300px;
+            h4{
+                width: 200px;
+            }
+            p{
+                width: 200px;
+            }
+        }
+        .div3{
+            height: 250px;
+            h4{
+                width: 200px;
+            }
+        }
+        .div4{
+            height: 450px;
+            h4{
+                width: 100%;
+            }
+            p{
+                width: 100%;
+            }
+        }
+        .div5{
+            height: 600px;
+            h4{
+                width: 200px;
+                font-size: var(--fs-600)
+            }
+            p{
+                width: 260px;
+            }
+        }
+        h4{
+            font-size: var(--fs-500);
+            margin: var(--fs-500) 0;
+        }
+    }
+}
